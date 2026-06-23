@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Secrets
+.env
+frontend/.env
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Build
+frontend/dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
