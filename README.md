@@ -19,7 +19,6 @@ Projekat demonstrira primenu kriptografije u praksi — svaka akcija vlasnika (p
 - [Testiranje](#testiranje)
 - [Deploy na Sepolia](#deploy-na-sepolia)
 - [Smart contract API](#smart-contract-api)
-- [Autor](#autor)
 
 ---
 
@@ -170,8 +169,8 @@ Projektvni_zadatak/
 ### 1. Kloniranje i instalacija
 
 ```bash
-git clone git@github.com:TVOJ_USERNAME/IME_REPA.git
-cd IME_REPA
+git clone git@github.com:Koturovic/multisig-wallet.git
+cd multisig-wallet
 
 npm install
 cd frontend && npm install && cd ..
@@ -188,7 +187,7 @@ U `.env` (root):
 
 ```env
 SEPOLIA_RPC_URL=https://sepolia.infura.io/v3/TVOJ_INFURA_KLJUC
-PRIVATE_KEY=tvoj_privatni_kljuc_bez_0x
+PRIVATE_KEY=privatni_kljuc_bez_0x
 OWNER_ADDRESSES=0xAdresa1,0xAdresa2,0xAdresa3
 REQUIRED_CONFIRMATIONS=2
 ```
@@ -214,13 +213,13 @@ cd frontend
 npm run dev
 ```
 
-Otvori `http://localhost:5173`, poveži MetaMask i testiraj sa nalozima definisanim pri deploy-u.
+Otvorite `http://localhost:5173`, povežite MetaMask i testirajte sa nalozima definisanim pri deploy-u.
 
 ---
 
 ## Testiranje
 
-Pokreni kompletan test suite:
+Pokrenite kompletan test suite:
 
 ```bash
 npm test
@@ -244,13 +243,13 @@ Testovi pokrivaju:
 npm run deploy:sepolia
 ```
 
-Skripta ispisuje adresu ugovora — kopiraj je u `frontend/.env`:
+Skripta ispisuje adresu ugovora — kopirajte je u `frontend/.env`:
 
 ```
 VITE_MULTISIG_ADDRESS=0x...
 ```
 
-Pošalji Sepolia ETH na adresu novčanika pre testiranja transakcija.
+Pošaljite Sepolia ETH na adresu novčanika pre testiranja transakcija.
 
 ---
 
